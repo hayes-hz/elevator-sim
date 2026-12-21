@@ -1,5 +1,7 @@
 # 电梯调度模拟系统 — Elevator Dispatch Simulation System
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 ## 项目简介
 
 本项目是一个基于 **Java SE + Swing** 的电梯调度模拟系统，采用 **MVC 四层架构**（View / Controller / Model / DB），
